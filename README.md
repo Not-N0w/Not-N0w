@@ -9,19 +9,19 @@ I primarily work on Java backend applications. I'm also interested in operating 
 <table>
   <tr>
     <td><b>Languages</b></td>
-    <td><img width="240" src="https://go-skill-icons.vercel.app/api/icons?i=java,python,c,cpp,assembly,bash,typescript,javascript&perline=6" /></td>
+    <td><img width="240" src="https://go-skill-icons.vercel.app/api/icons?i=java,python,c,cpp,assembly,bash,typescript,javascript&perline=8" /></td>
   </tr>
   <tr>
     <td><b>Frameworks & Web</b></td>
-    <td><img width="240" src="https://go-skill-icons.vercel.app/api/icons?i=spring,springdatajpa,springsecurity,qt,angular,primeng,html,css&perline=6" /></td>
+    <td><img width="240" src="https://go-skill-icons.vercel.app/api/icons?i=spring,springdatajpa,springsecurity,qt,angular,primeng,html,css&perline=8" /></td>
   </tr>
   <tr>
     <td><b>Backend, Data & Security</b></td>
-    <td><img width="240" src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,redis,dbeaver,tomcat,apache,keycloak,jwt,api&perline=6" /></td>
+    <td><img width="240" src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,redis,dbeaver,tomcat,apache,keycloak,jwt,api&perline=8" /></td>
   </tr>
   <tr>
     <td><b>Tools & Environment</b></td>
-    <td><img width="240" src="https://go-skill-icons.vercel.app/api/icons?i=git,github,gitlab,docker,maven,gradle,npm,junit,selenium,postman,linux,ubuntu,idea,vscode&perline=6" /></td>
+    <td><img width="240" src="https://go-skill-icons.vercel.app/api/icons?i=git,github,gitlab,docker,maven,gradle,npm,junit,selenium,postman,linux,ubuntu,idea,vscode&perline=8" /></td>
   </tr>
 </table>
 
