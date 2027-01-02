@@ -1,8 +1,10 @@
 # Hi, I'm Iaroslav Makogon 👋
 
-I build Java backends. I'm a third-year **System and Applied Software** student at **ITMO University**, with a particular interest in operating systems and computer architecture.
+I build Java backends and study operating systems and computer architecture. I'm a third-year System and Applied Software student at ITMO University.
 
-**Main stack** · Java · Spring Boot · PostgreSQL · Redis · Docker
+
+**Backend** · Java · Spring Boot · PostgreSQL · Docker  
+**Systems** · C · RISC-V assembly · Linux · xv6
 
 [LinkedIn](https://www.linkedin.com/in/iaroslav-makogon/) · [Email](mailto:yar.mcogon@gmail.com) · [Telegram](https://t.me/yaroslav_makogon)
 
