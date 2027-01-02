@@ -1,4 +1,4 @@
-# Hi, I'm Yaroslav Makogon 👋
+# Hi, I'm Iaroslav Makogon 👋
 
 I'm a third-year student at **ITMO University**, studying **System and Applied Software**.
 
